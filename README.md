@@ -1,8 +1,3 @@
-
-<div align="center">
-
-<img src="" width="150" "C:\Users\karli\Downloads\Retrato Circular Elegante em Azul Royal.png"alt="Karliany Missagia"/>
-
 # Karliany Missagia
 
 ### Front-End Developer | Future Full-Stack Developer
