@@ -1,71 +1,138 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:B04CFF&height=180&section=header&text=Hello,%20I'm%20Karliany%20Missagia!&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=20"/>
+<img src="" width="150" "C:\Users\karli\Downloads\Retrato Circular Elegante em Azul Royal.png"alt="Karliany Missagia"/>
 
-<img src="https://github.com/karlianymissagia.png" width="150" style="border-radius:50%;" alt="Karliany Missagia"/>
+# Karliany Missagia
 
-### 💜 Building my future, one line of code at a time.
+### Front-End Developer | Future Full-Stack Developer
 
-[![GitHub](https://img.shields.io/badge/GitHub-100010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karlianymissagia)
-[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/karlianymissagia?dmpr=MW1ubzBheWE0ZTQ3Mw%3D%3D&utm_source=qr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karlianymissagia)
+*Building modern and responsive web experiences.*
+
+<a href="www.linkedin.com/in/karlianymissagia">
+  <img src="https://img.shields.io/badge/LinkedIn-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/karlianymissagia">
+  <img src="https://img.shields.io/badge/GitHub-E8A0BF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:karlianygmissagia@gmail.com">
+  <img src="https://img.shields.io/badge/Email-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
----
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 👩🏻‍💻 About Me
 
-## 🚀 About Me
+I'm a Front-End Web Developer passionate about technology, creativity, and building modern, responsive, and user-friendly digital experiences.
 
-- 👩🏻‍💻 Aspiring Software Developer
-- 🌱 Currently learning HTML, CSS and JavaScript
-- ✨ Always learning, always growing
-- 💻 Focused on building real-world projects
-- 🇧🇷 Based in Brazil
-- 🌍 Open to new opportunities
+- 🎓 Currently pursuing Web Development at DevClub.
+- 💻 Skilled in HTML and CSS, expanding my knowledge of JavaScript and React.
+- 🎯 Focused on clean code, responsive design, and intuitive user interfaces.
+- 🚀 Working towards becoming a Full-Stack Developer.
+- 🌎 Portuguese (Native) | Italian (B1).
+- 💼 Open to freelance projects, remote opportunities, and professional collaborations.
 
-</td>
-<td width="50%" valign="top">
+*Driven by curiosity. Inspired by creativity. Committed to growth.*
+
+<br>
 
 ## 🛠️ Technologies & Tools
 
-<div align="center">
+### Core Technologies
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
-
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
 </div>
 
-</td>
-</tr>
-</table>
+### Currently Developing
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=js,react&theme=dark"/>
+</div>
+
+### Development Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+</div>
+
+<br>
+
+## 🎓 Education
+
+**DevClub — Web Development Program**
+
+Professional training in Front-End and Full-Stack Web Development — In Progress.
+
+<br>
+
+## 🎯 Current Focus
+
+- Building modern and responsive websites.
+- Strengthening my JavaScript and React skills.
+- Developing functional and visually engaging web projects.
+- Applying clean code and development best practices.
+- Improving user experience and web accessibility.
+- Expanding my knowledge toward Full-Stack Development.
+
+<br>
+
+## 🌎 Languages
+
+🇧🇷 **Portuguese** — Native
+
+🇮🇹 **Italian** — Intermediate (B1 — CEFR)
+
+<br>
+
+## 📂 Projects
+
+Explore my repositories to discover my web development projects, technical skills, and professional growth.
+
+<a href="https://github.com/karlianymissagia?tab=repositories">
+  <img src="https://img.shields.io/badge/View%20My%20Projects-E8A0BF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br>
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karlianymissagia&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=BB86FC&text_color=E6E6FA&rank_icon=github" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=karlianymissagia&show_icons=true&hide_border=true&bg_color=00000000&title_color=E8A0BF&icon_color=E8A0BF&text_color=999999"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karlianymissagia&layout=compact&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=E6E6FA" />
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=karlianymissagia&theme=midnight-purple&hide_border=true&background=0D1117&ring=C77DFF&fire=BB86FC&currStreakLabel=C77DFF" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karlianymissagia&layout=compact&hide_border=true&bg_color=00000000&title_color=E8A0BF&text_color=999999"/>
 
 </div>
 
----
+<br>
+
+## 💼 Professional Opportunities
+
+Open to:
+
+- Front-End Development opportunities.
+- Freelance web development projects.
+- Remote work opportunities.
+- Professional collaborations.
+
+<br>
 
 <div align="center">
 
-### 💜 Code today, freedom tomorrow.
+## 🚀 Let's Build Something Amazing Together!
 
-🇮🇹 | Dream big. Code bigger.
+*Combining technology, creativity, and continuous improvement to create meaningful digital solutions.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:B04CFF&height=100&section=footer"/>
+<a href="URL_DO_SEU_LINKEDIN">
+  <img src="https://img.shields.io/badge/Let's%20Connect-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:SEU_EMAIL">
+  <img src="https://img.shields.io/badge/Get%20in%20Touch-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
+
 
