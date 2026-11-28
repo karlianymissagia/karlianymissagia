@@ -1,17 +1,20 @@
+
+<div align="center">
+
 # Karliany Missagia
 
 ### Front-End Developer | Future Full-Stack Developer
 
 *Building modern and responsive web experiences.*
 
-<a href="www.linkedin.com/in/karlianymissagia">
+<a href="https://www.linkedin.com/in/karlianymissagia">
   <img src="https://img.shields.io/badge/LinkedIn-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/karlianymissagia">
   <img src="https://img.shields.io/badge/GitHub-E8A0BF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:karlianygmissagia@gmail.com">
-  <img src="https://img.shields.io/badge/Email-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -41,7 +44,7 @@ I'm a Front-End Web Developer passionate about technology, creativity, and build
   <img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
 </div>
 
-### Currently Developing
+### Currently Learning
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=js,react&theme=dark"/>
@@ -112,6 +115,7 @@ Open to:
 - Freelance web development projects.
 - Remote work opportunities.
 - Professional collaborations.
+- International career opportunities.
 
 <br>
 
@@ -121,13 +125,16 @@ Open to:
 
 *Combining technology, creativity, and continuous improvement to create meaningful digital solutions.*
 
-<a href="URL_DO_SEU_LINKEDIN">
+<a href="https://www.linkedin.com/in/karlianymissagia">
   <img src="https://img.shields.io/badge/Let's%20Connect-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:karlianygmissagia@gmail.com">
   <img src="https://img.shields.io/badge/Get%20in%20Touch-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-</div>
+<br><br>
 
+*Driven by passion. Focused on quality. Committed to growth.*
+
+</div>
 
